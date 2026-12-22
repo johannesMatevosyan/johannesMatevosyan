@@ -1,6 +1,6 @@
 # Hi, I'm Hovhannes (Johannes) Matevosyan 👋
 
-**Senior Frontend Engineer · 10+ years · React & Angular · now building Web3 frontend infrastructure**
+**Senior Full-Stack Engineer · 10+ years · Angular, React & NestJS · now building Web3 frontend infrastructure**
 
 I build production-grade frontend systems — from enterprise fintech platforms to blockchain-native dApps — and I'm currently focused on Web3: wallet integration, transaction safety, on-chain data, and the UX problems that are specific to decentralized systems.
 
