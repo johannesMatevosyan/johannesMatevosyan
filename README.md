@@ -25,6 +25,7 @@ A production-grade Web3 DeFi portfolio dashboard: wallet connection, SIWE authen
 |---|---|---|
 | **[TradeForge](https://github.com/johannesMatevosyan/tradeforge)** | Full-stack trading platform — 20 Nx libraries, 38 components, 11 REST controllers, 14 backend services | Angular · NestJS · Prisma · Nx Monorepo |
 | **[TradeMind AI](https://github.com/johannesMatevosyan/trademind)** | AI-assisted trading journal that turns free-form entries into structured trade reviews instead of another passive log | Next.js · Supabase · OpenAI API |
+| [angular-nest-cicd](https://github.com/johannesMatevosyan/angular-nest-cicd) | Task manager with a full CI/CD pipeline: GitHub Actions, Docker, quality gates, automatic deployment | Angular · NestJS · Nx · Docker · Vercel · Render · Supabase |
 
 ## 🛠️ Core stack
 
